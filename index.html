@@ -1,54 +1,65 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Ahmed DevOps Page</title>
+    <title>Ahmed Ibrahim - DevOps Lab</title>
     <style>
         body {
             margin: 0;
             font-family: Arial;
-            background: linear-gradient(to right, #4facfe, #00f2fe);
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: white;
             text-align: center;
         }
 
-        .container {
-            margin-top: 100px;
+        .card {
             background: white;
-            width: 300px;
-            margin-left: auto;
-            margin-right: auto;
-            padding: 20px;
-            border-radius: 10px;
+            color: black;
+            width: 320px;
+            margin: 100px auto;
+            padding: 25px;
+            border-radius: 12px;
         }
 
         h1 {
-            color: #333;
+            margin-bottom: 10px;
         }
 
         p {
             color: gray;
+            font-size: 14px;
         }
 
-        button {
+        .btn {
+            margin-top: 15px;
             padding: 10px 20px;
             border: none;
-            background: blue;
+            background: #667eea;
             color: white;
-            border-radius: 5px;
+            border-radius: 6px;
         }
 
-        button:hover {
-            background: darkblue;
+        .btn:hover {
+            background: #5a67d8;
             transform: scale(1.05);
         }
     </style>
 </head>
 <body>
 
-<div class="container">
-    <h1>My DevOps Lab</h1>
-    <p>This is my deployed web page using Git and Azure</p>
-    <button onclick="alert('Hello Sir!')">Click Me</button>
+<div class="card">
+    <h1>Ahmed Ibrahim</h1>
+    <h3>DevOps Lab Task</h3>
+    <p>This is my personal web page created for my DevOps lab.</p>
+    <p>I have used Git and GitHub to manage my code.</p>
+    
+    <button class="btn" onclick="showMessage()">Click Me</button>
 </div>
+
+<script>
+function showMessage() {
+    alert("Hello Sir, this is my DevOps project!");
+}
+</script>
 
 </body>
 </html>
