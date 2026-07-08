@@ -1,65 +1,161 @@
-<!DOCTYPE html>
-<html>
+﻿<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Ahmed Ibrahim - DevOps Lab</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial;
-            background: linear-gradient(to right, #667eea, #764ba2);
-            color: white;
-            text-align: center;
-        }
-
-        .card {
-            background: white;
-            color: black;
-            width: 320px;
-            margin: 100px auto;
-            padding: 25px;
-            border-radius: 12px;
-        }
-
-        h1 {
-            margin-bottom: 10px;
-        }
-
-        p {
-            color: gray;
-            font-size: 14px;
-        }
-
-        .btn {
-            margin-top: 15px;
-            padding: 10px 20px;
-            border: none;
-            background: #667eea;
-            color: white;
-            border-radius: 6px;
-        }
-
-        .btn:hover {
-            background: #5a67d8;
-            transform: scale(1.05);
-        }
-    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Ibrahim | DevOps Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="page-shell">
+        <header>
+            <div class="brand">Ahmed Ibrahim</div>
+            <nav>
+                <a class="nav-link" href="#about">About</a>
+                <a class="nav-link" href="#skills">Skills</a>
+                <a class="nav-link" href="#contact">Contact</a>
+            </nav>
+            <button class="theme-toggle" type="button" onclick="toggleTheme()">Theme</button>
+        </header>
 
-<div class="card">
-    <h1>Ahmed Ibrahim</h1>
-    <h3>DevOps Lab Task</h3>
-    <p>This is my personal web page created for my DevOps lab.</p>
-    <p>I have used Git and GitHub to manage my code.</p>
-    
-    <button class="btn" onclick="showMessage()">Click Me</button>
-</div>
+        <section class="hero">
+            <div class="hero-copy reveal">
+                <div class="eyebrow">DevOps Engineer</div>
+                <h1>Building reliable cloud workflows for modern teams.</h1>
+                <p class="lead">I specialize in automating deployments, securing CI/CD pipelines, and creating observability systems that make operations smarter, faster, and more predictable.</p>
+                <div class="typewriter"><span id="typed-text"></span></div>
+                <div class="hero-actions">
+                    <button class="button-primary" type="button" onclick="openIntro()">Explore Highlights</button>
+                    <a class="button-secondary" href="#contact">Let's Connect</a>
+                </div>
+                <div class="featured-stats">
+                    <button class="stat-card stat-action" type="button" data-stat="projects" aria-label="Open projects detail">
+                        <strong id="projects-count">0</strong>
+                        <span>Automated projects delivered</span>
+                    </button>
+                    <button class="stat-card stat-action" type="button" data-stat="pipelines" aria-label="Open pipelines detail">
+                        <strong id="pipelines-count">0</strong>
+                        <span>CI/CD pipelines configured</span>
+                    </button>
+                    <button class="stat-card stat-action" type="button" data-stat="uptime" aria-label="Open uptime detail">
+                        <strong id="uptime-count">99</strong>
+                        <span>% uptime focus for production systems</span>
+                    </button>
+                </div>
+            </div>
 
-<script>
-function showMessage() {
-    alert("Hello Sir, this is my DevOps project!");
-}
-</script>
+            <div class="info-card reveal" style="align-self: start;">
+                <h3>DevOps Lab Showcase</h3>
+                <p>Proof of concept for infrastructure automation, container orchestration, and developer tooling using Git, GitHub, and modern cloud workflows.</p>
+                <div class="chips">
+                    <span class="chip">GitHub Actions</span>
+                    <span class="chip">Docker</span>
+                    <span class="chip">Kubernetes</span>
+                    <span class="chip">Terraform</span>
+                    <span class="chip">Azure CLI</span>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="visual-header">
+                    <div>
+                        <h3>Live workflow pulse</h3>
+                        <p>Real-time release readiness with deploy, monitor, test, and scale signals.</p>
+                    </div>
+                    <div class="visual-glow" aria-hidden="true"></div>
+                </div>
+                <div class="visual-list">
+                    <div class="visual-item">
+                        <span>Deployment Health</span>
+                        <strong>Stable</strong>
+                    </div>
+                    <div class="visual-item">
+                        <span>Pipeline Speed</span>
+                        <strong>86%</strong>
+                    </div>
+                    <div class="visual-item">
+                        <span>Feedback loop</span>
+                        <strong>2.4h</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <section id="about" class="panel reveal">
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>About Me</h3>
+                    <p>I am creating a polished portfolio experience to present my DevOps skills with a high-quality interface, strong UX, and interactive JavaScript components.</p>
+                    <p>My goal is to deliver solutions that combine simplicity with automation, turning manual workflows into consistent, repeatable systems.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Professional Focus</h3>
+                    <p>Working on team-ready tooling, environment provisioning, automated testing, and continuous delivery pipelines that scale with your application.</p>
+                    <div class="chips">
+                        <span class="chip">CI/CD</span>
+                        <span class="chip">Observability</span>
+                        <span class="chip">Infrastructure as Code</span>
+                        <span class="chip">Security</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="panel reveal">
+            <h2>Core Technologies</h2>
+            <div class="workflow-panel">
+                <div class="skill-row">
+                    <p><span>Infrastructure as Code</span><strong>92%</strong></p>
+                    <div class="skill-bar"><span data-width="92%"></span></div>
+                </div>
+                <div class="skill-row">
+                    <p><span>Container Orchestration</span><strong>88%</strong></p>
+                    <div class="skill-bar"><span data-width="88%"></span></div>
+                </div>
+                <div class="skill-row">
+                    <p><span>Cloud Automation</span><strong>94%</strong></p>
+                    <div class="skill-bar"><span data-width="94%"></span></div>
+                </div>
+            </div>
+            <div class="chips">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">Git</span>
+                <span class="chip">GitHub</span>
+                <span class="chip">Azure</span>
+                <span class="chip">Docker</span>
+                <span class="chip">Terraform</span>
+            </div>
+        </section>
+
+        <section id="contact" class="panel reveal">
+            <div class="info-card">
+                <h3>Contact</h3>
+                <p>Ready to show the full DevOps workflow and engineering craftsmanship. Send a message, or use the contact methods in your GitHub profile.</p>
+                <div class="chips">
+                    <span class="chip">GitHub: @AhmedIbrahim</span>
+                    <span class="chip">Email: ahmed@example.com</span>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer reveal">
+            <p>Built with HTML, CSS, and JavaScript for a smarter DevOps portfolio.</p>
+            <p>© <span id="current-year"></span> Ahmed Ibrahim</p>
+        </footer>
+    </div>
+
+    <div class="modal-backdrop" id="introModal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal">
+            <button class="modal-close" type="button" aria-label="Close modal" onclick="closeIntro()">×</button>
+            <h2 id="modal-title">Project Highlights</h2>
+            <div class="modal-body" id="modal-body">
+                <p>Interactive elements in this page include a typewriter introduction, smooth reveal animations, a theme toggle, and content sections built for presentation quality.</p>
+                <p>It is designed to look professional while demonstrating DevOps attention to detail, modern interface standards, and a polished user experience.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
 </body>
 </html>
